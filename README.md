@@ -1,6 +1,6 @@
 # Çalışma Defterim
 
-Güncel sürüm: **1.16.0**
+Güncel sürüm: **1.16.1**
 
 ## Mac'e kurulum
 
@@ -12,4 +12,4 @@ Sonraki sürümler program içinden gelir: altta **“Yeni sürüm hazır · Gü
 
 ## Bu sürümde
 
-Şahsi finans: bankanın ödeme planı PDF'ini okuyup borca bağlama
+Dosyalar pencereye sürüklenip bırakılabiliyor
