@@ -1,6 +1,6 @@
 # Çalışma Defterim
 
-Güncel sürüm: **1.15.0**
+Güncel sürüm: **1.15.1**
 
 ## Mac'e kurulum
 
@@ -12,4 +12,4 @@ Sonraki sürümler program içinden gelir: altta **“Yeni sürüm hazır · Gü
 
 ## Bu sürümde
 
-İlk program sürümü: Kaydet düğmesi (⌘S), Belgeler'e otomatik yedek, program içi otomatik güncelleme.
+Kaydet düğmesi (⌘S) ve Belgeler'e otomatik yedek; ana ekranın gereksiz yenilenmesi ve saatlerin geç görünmesi düzeltildi; tekrar eklenen saat/şehirler temizlenir; hava durumu satırı taşması düzeltildi.
