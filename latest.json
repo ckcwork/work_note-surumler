@@ -1,19 +1,19 @@
 {
-  "version": "1.15.2",
-  "notes": "Kayıtları ekibe ekle sorusu kaldırıldı; güncelleme hatası daha açık anlatılıyor",
-  "pub_date": "2026-12-14T10:08:53Z",
+  "version": "1.16.0",
+  "notes": "Şahsi finans: bankanın ödeme planı PDF'ini okuyup borca bağlama",
+  "pub_date": "2026-12-14T11:10:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSjFJZXlUbGQ4V2duQTE5c29ic2kwLzBOYTNCMnBpVFRoYlV2WDFVS0tBR2F1OTNsL0k4dmhPN2lqdUZQTWt4TUo2M2RrR1M3ai9pMlVKRXUwMFBYTXJsU3RiaGg4bWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQyOTE3CWZpbGU6w4dhbMSxxZ9tYSBEZWZ0ZXJpbS5hcHAudGFyLmd6CXZlcnNpb246MS4xNS4yCk5yWGxNRUMvV3R2amRldll0YXlMQjAxZ01XN2xnUVpZVzlxb0JQWDlZSUhqVmlYZnV5K01KZ2VBazFHcmlQS2NnNHhJTnpLSHFlbEFGVVoyQ3dXd0JRPT0K",
-      "url": "https://raw.githubusercontent.com/ckcwork/work_note-surumler/main/Calisma-Defterim-1.15.2-Mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSjFJZXlUbGQ4V3Q5d0lxNmk1U2w5LzN4SzltYWg5ZUwra0prRHBiSm9kWkFFWkFVdk9oMUY5VHZHYUczSEhkeVdlSndzT0FpdWRxYzJML211YnhNT3hhdC9mNVJqY1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ2NjE0CWZpbGU6w4dhbMSxxZ9tYSBEZWZ0ZXJpbS5hcHAudGFyLmd6CXZlcnNpb246MS4xNi4wCmdWeURCNURJTTJaSTQweDNiUUxsS1RiNnZIUnRHc2JwQXVJeVRqREcvZSsxRU51aUdoQi9CT216ekhJQUlTL1ZxTGxqVksxRWVMN1RHNjNaY2F1dkR3PT0K",
+      "url": "https://raw.githubusercontent.com/ckcwork/work_note-surumler/main/Calisma-Defterim-1.16.0-Mac.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSjFJZXlUbGQ4V2duQTE5c29ic2kwLzBOYTNCMnBpVFRoYlV2WDFVS0tBR2F1OTNsL0k4dmhPN2lqdUZQTWt4TUo2M2RrR1M3ai9pMlVKRXUwMFBYTXJsU3RiaGg4bWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQyOTE3CWZpbGU6w4dhbMSxxZ9tYSBEZWZ0ZXJpbS5hcHAudGFyLmd6CXZlcnNpb246MS4xNS4yCk5yWGxNRUMvV3R2amRldll0YXlMQjAxZ01XN2xnUVpZVzlxb0JQWDlZSUhqVmlYZnV5K01KZ2VBazFHcmlQS2NnNHhJTnpLSHFlbEFGVVoyQ3dXd0JRPT0K",
-      "url": "https://raw.githubusercontent.com/ckcwork/work_note-surumler/main/Calisma-Defterim-1.15.2-Mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSjFJZXlUbGQ4V3Q5d0lxNmk1U2w5LzN4SzltYWg5ZUwra0prRHBiSm9kWkFFWkFVdk9oMUY5VHZHYUczSEhkeVdlSndzT0FpdWRxYzJML211YnhNT3hhdC9mNVJqY1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ2NjE0CWZpbGU6w4dhbMSxxZ9tYSBEZWZ0ZXJpbS5hcHAudGFyLmd6CXZlcnNpb246MS4xNi4wCmdWeURCNURJTTJaSTQweDNiUUxsS1RiNnZIUnRHc2JwQXVJeVRqREcvZSsxRU51aUdoQi9CT216ekhJQUlTL1ZxTGxqVksxRWVMN1RHNjNaY2F1dkR3PT0K",
+      "url": "https://raw.githubusercontent.com/ckcwork/work_note-surumler/main/Calisma-Defterim-1.16.0-Mac.app.tar.gz"
     },
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSjFJZXlUbGQ4V2duQTE5c29ic2kwLzBOYTNCMnBpVFRoYlV2WDFVS0tBR2F1OTNsL0k4dmhPN2lqdUZQTWt4TUo2M2RrR1M3ai9pMlVKRXUwMFBYTXJsU3RiaGg4bWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQyOTE3CWZpbGU6w4dhbMSxxZ9tYSBEZWZ0ZXJpbS5hcHAudGFyLmd6CXZlcnNpb246MS4xNS4yCk5yWGxNRUMvV3R2amRldll0YXlMQjAxZ01XN2xnUVpZVzlxb0JQWDlZSUhqVmlYZnV5K01KZ2VBazFHcmlQS2NnNHhJTnpLSHFlbEFGVVoyQ3dXd0JRPT0K",
-      "url": "https://raw.githubusercontent.com/ckcwork/work_note-surumler/main/Calisma-Defterim-1.15.2-Mac.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSjFJZXlUbGQ4V3Q5d0lxNmk1U2w5LzN4SzltYWg5ZUwra0prRHBiSm9kWkFFWkFVdk9oMUY5VHZHYUczSEhkeVdlSndzT0FpdWRxYzJML211YnhNT3hhdC9mNVJqY1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQ2NjE0CWZpbGU6w4dhbMSxxZ9tYSBEZWZ0ZXJpbS5hcHAudGFyLmd6CXZlcnNpb246MS4xNi4wCmdWeURCNURJTTJaSTQweDNiUUxsS1RiNnZIUnRHc2JwQXVJeVRqREcvZSsxRU51aUdoQi9CT216ekhJQUlTL1ZxTGxqVksxRWVMN1RHNjNaY2F1dkR3PT0K",
+      "url": "https://raw.githubusercontent.com/ckcwork/work_note-surumler/main/Calisma-Defterim-1.16.0-Mac.app.tar.gz"
     }
   }
 }
